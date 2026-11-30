@@ -1,0 +1,211 @@
+{
+  "month": "2026-11",
+  "label": "November 2026",
+  "days": 28,
+  "first_day": "2026-11-02",
+  "last_day": "2026-11-30",
+  "start": 85.0,
+  "end": 77.6,
+  "low": 77.6,
+  "high": 84.4,
+  "moves": 22,
+  "split_days": 7,
+  "votes": {
+    "Nuclear": {
+      "worse": 15,
+      "hold": 10,
+      "better": 3
+    },
+    "Climate": {
+      "worse": 18,
+      "hold": 8,
+      "better": 2
+    },
+    "Bio": {
+      "worse": 17,
+      "hold": 9,
+      "better": 2
+    },
+    "AI & tech": {
+      "worse": 21,
+      "hold": 5,
+      "better": 2
+    },
+    "Geopolitics": {
+      "worse": 18,
+      "hold": 9,
+      "better": 1
+    }
+  },
+  "biggest": [
+    {
+      "date": "2026-11-02",
+      "from": 85.0,
+      "to": 84.4,
+      "lede": "We hold the clock at 85.0 seconds, with the single biggest concern being the surge of extreme weather events across multiple regions."
+    },
+    {
+      "date": "2026-11-04",
+      "from": 84.0,
+      "to": 83.5,
+      "lede": "The clock moves to 83.5 seconds, 0.5 closer to midnight than yesterday: ebola evacuation adds a fresh bio‑risk."
+    },
+    {
+      "date": "2026-11-05",
+      "from": 83.5,
+      "to": 83.0,
+      "lede": "The clock moves to 83.0 seconds, 0.5 closer to midnight than yesterday: uS threats to resume attacks on Iran raise nuclear tension."
+    },
+    {
+      "date": "2026-11-07",
+      "from": 82.8,
+      "to": 82.3,
+      "lede": "The clock moves to 82.3 seconds, 0.5 closer to midnight than yesterday: new severe flooding in the US and worsening Ebola security situation."
+    },
+    {
+      "date": "2026-11-13",
+      "from": 81.8,
+      "to": 81.3,
+      "lede": "The clock moves to 81.3 seconds, 0.5 closer to midnight than yesterday: funding cuts and drought worsen climate risk."
+    }
+  ],
+  "official": 85,
+  "title": "November 2026: Clock Slides Toward Midnight",
+  "summary": "The Doomsday Clock began November at 85.0 seconds and ended at 77.6 seconds, its lowest point of the month. The single biggest driver of the decline was a cascade of worsening nuclear and climate pressures, especially new nuclear threats from Iran, North Korea and Russia and a series of extreme‑weather events.",
+  "sections": [
+    {
+      "heading": "What moved the clock",
+      "body": [
+        "The clock fell from 85.0 to 77.6 seconds as new nuclear tensions (Iran lifting missile‑range limits, US strikes on Iranian sites, North Korea’s uranium enrichment expansion, Russia’s nuclear‑armed satellite and submarine) repeatedly added seconds, while climate risks intensified with severe flooding in the US, drought in Iraq, and collapsing climate‑finance pledges. These developments together accounted for most of the 7.4‑second slide.",
+        "A few modest gains briefly offset the trend: on 12 Nov the clock moved 0.1 second farther from midnight after climate‑finance pledges collapsed but bio‑ and AI‑related risks improved, and on 27 Nov a 0.1‑second retreat occurred as North Korea pledged a new nuclear expansion (which later added risk) and a FIFA cyber‑attack introduced fresh tech danger."
+      ]
+    },
+    {
+      "heading": "Where the experts disagreed",
+      "body": [
+        "Disagreement occurred on seven days when at least one expert voted \"worse\" and another voted \"better\": 9 Nov (AI & tech & Geopolitics vs. Nuclear), 10 Nov (Climate, Bio, Geopolitics vs. Nuclear), 11 Nov (Bio, Geopolitics vs. Climate, AI & tech), 12 Nov (Climate vs. Bio, AI & tech), 13 Nov (Climate, AI & tech vs. Nuclear, Bio), 28 Nov (Nuclear, Climate, AI & tech vs. Geopolitics), and 30 Nov (Bio, Geopolitics vs. Climate)."
+      ]
+    },
+    {
+      "heading": "What to watch next month",
+      "body": [
+        "Key indicators for December include whether diplomatic channels can curb the nuclear escalation between Iran, North Korea and Russia, and whether climate‑finance mechanisms recover after the COP31 shortfall. Monitoring new AI regulatory actions and any large‑scale cyber incidents will also be essential, as these domains have repeatedly shifted the clock this month."
+      ]
+    }
+  ],
+  "series": [
+    {
+      "date": "2026-11-02",
+      "seconds": 84.4
+    },
+    {
+      "date": "2026-11-03",
+      "seconds": 84.0
+    },
+    {
+      "date": "2026-11-04",
+      "seconds": 83.5
+    },
+    {
+      "date": "2026-11-05",
+      "seconds": 83.0
+    },
+    {
+      "date": "2026-11-06",
+      "seconds": 82.8
+    },
+    {
+      "date": "2026-11-07",
+      "seconds": 82.3
+    },
+    {
+      "date": "2026-11-08",
+      "seconds": 81.9
+    },
+    {
+      "date": "2026-11-09",
+      "seconds": 81.9
+    },
+    {
+      "date": "2026-11-10",
+      "seconds": 81.7
+    },
+    {
+      "date": "2026-11-11",
+      "seconds": 81.7
+    },
+    {
+      "date": "2026-11-12",
+      "seconds": 81.8
+    },
+    {
+      "date": "2026-11-13",
+      "seconds": 81.3
+    },
+    {
+      "date": "2026-11-14",
+      "seconds": 80.8
+    },
+    {
+      "date": "2026-11-15",
+      "seconds": 80.8
+    },
+    {
+      "date": "2026-11-16",
+      "seconds": 80.3
+    },
+    {
+      "date": "2026-11-17",
+      "seconds": 80.0
+    },
+    {
+      "date": "2026-11-18",
+      "seconds": 79.5
+    },
+    {
+      "date": "2026-11-19",
+      "seconds": 79.0
+    },
+    {
+      "date": "2026-11-20",
+      "seconds": 78.7
+    },
+    {
+      "date": "2026-11-21",
+      "seconds": 78.4
+    },
+    {
+      "date": "2026-11-22",
+      "seconds": 78.4
+    },
+    {
+      "date": "2026-11-23",
+      "seconds": 78.2
+    },
+    {
+      "date": "2026-11-24",
+      "seconds": 77.8
+    },
+    {
+      "date": "2026-11-26",
+      "seconds": 77.6
+    },
+    {
+      "date": "2026-11-27",
+      "seconds": 77.7
+    },
+    {
+      "date": "2026-11-28",
+      "seconds": 77.6
+    },
+    {
+      "date": "2026-11-29",
+      "seconds": 77.6
+    },
+    {
+      "date": "2026-11-30",
+      "seconds": 77.6
+    }
+  ],
+  "generated_at": "2026-11-30T23:54:41+00:00"
+}
