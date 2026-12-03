@@ -1,11 +1,143 @@
 {
   "sample": false,
-  "date": "2026-12-02",
-  "seconds": 77.1,
-  "previous": 77.6,
+  "date": "2026-12-03",
+  "seconds": 76.8,
+  "previous": 77.1,
   "official_reset": false,
   "anchor": 85.0,
   "pressures": [
+    {
+      "id": "climate-extreme",
+      "area": "Climate",
+      "name": "New extreme weather events",
+      "weight": 3.0,
+      "since": "2026-11-02",
+      "last_seen": "2026-12-03",
+      "status": "up",
+      "delta": 0.3
+    },
+    {
+      "id": "bio-ebola",
+      "area": "Bio",
+      "name": "Ebola outbreak worsening in DR Congo",
+      "weight": 1.6,
+      "since": "2026-11-14",
+      "last_seen": "2026-12-02",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-misuse",
+      "area": "AI & tech",
+      "name": "AI cheating on national exam",
+      "weight": 0.6,
+      "since": "2026-11-16",
+      "last_seen": "2026-12-02",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-us-iran",
+      "area": "Nuclear",
+      "name": "US threats to resume attacks on Iran",
+      "weight": 0.5,
+      "since": "2026-11-05",
+      "last_seen": "2026-11-28",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-cyberalert",
+      "area": "AI & tech",
+      "name": "Fake nuclear/chemical emergency alerts",
+      "weight": 0.5,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-28",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-litigation",
+      "area": "AI & tech",
+      "name": "Lawsuits to freeze new AI models",
+      "weight": 0.5,
+      "since": "2026-11-13",
+      "last_seen": "2026-12-02",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-russia-satellite",
+      "area": "Nuclear",
+      "name": "Russia may launch nuclear‑armed satellite",
+      "weight": 0.3,
+      "since": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "geopolitics-houthi-missile",
+      "area": "Geopolitics",
+      "name": "Houthis launch missiles toward Riyadh",
+      "weight": 0.3,
+      "since": "2026-11-16",
+      "last_seen": "2026-11-16",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-anthrax",
+      "area": "Bio",
+      "name": "Anthrax outbreak in DR Congo wildlife",
+      "weight": 0.2,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-02",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-birdflu",
+      "area": "Bio",
+      "name": "Human case of avian influenza in Washington",
+      "weight": 0.2,
+      "since": "2026-11-03",
+      "last_seen": "2026-11-03",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-fridgeattack",
+      "area": "AI & tech",
+      "name": "Cyberattack on European supermarket refrigeration",
+      "weight": 0.2,
+      "since": "2026-11-03",
+      "last_seen": "2026-11-03",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-bloodbank-cyber",
+      "area": "AI & tech",
+      "name": "Cyberattack on French blood banks",
+      "weight": 0.2,
+      "since": "2026-11-05",
+      "last_seen": "2026-11-05",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-ukraine-bridge",
+      "area": "Nuclear",
+      "name": "Ukrainian strike on Kerch Bridge",
+      "weight": 0.1,
+      "since": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "status": "fading",
+      "delta": 0.0
+    }
+  ],
+  "pressures_before": [
     {
       "id": "climate-extreme",
       "area": "Climate",
@@ -137,216 +269,72 @@
       "delta": 0.0
     }
   ],
-  "pressures_before": [
-    {
-      "id": "climate-extreme",
-      "area": "Climate",
-      "name": "New extreme weather events",
-      "weight": 2.6,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-30",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-ebola",
-      "area": "Bio",
-      "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 1.5,
-      "since": "2026-11-14",
-      "last_seen": "2026-12-01",
-      "status": "up",
-      "delta": 0.2
-    },
-    {
-      "id": "nuclear-us-iran",
-      "area": "Nuclear",
-      "name": "US threats to resume attacks on Iran",
-      "weight": 0.5,
-      "since": "2026-11-05",
-      "last_seen": "2026-11-28",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-misuse",
-      "area": "AI & tech",
-      "name": "AI cheating on national exam",
-      "weight": 0.5,
-      "since": "2026-11-16",
-      "last_seen": "2026-11-26",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-cyberalert",
-      "area": "AI & tech",
-      "name": "Fake nuclear/chemical emergency alerts",
-      "weight": 0.5,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-28",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-litigation",
-      "area": "AI & tech",
-      "name": "Lawsuits to freeze new AI models",
-      "weight": 0.3,
-      "since": "2026-11-13",
-      "last_seen": "2026-12-01",
-      "status": "down",
-      "delta": -0.2
-    },
-    {
-      "id": "nuclear-russia-satellite",
-      "area": "Nuclear",
-      "name": "Russia may launch nuclear‑armed satellite",
-      "weight": 0.3,
-      "since": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "geopolitics-houthi-missile",
-      "area": "Geopolitics",
-      "name": "Houthis launch missiles toward Riyadh",
-      "weight": 0.3,
-      "since": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-anthrax",
-      "area": "Bio",
-      "name": "Anthrax outbreak in DR Congo wildlife",
-      "weight": 0.2,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-birdflu",
-      "area": "Bio",
-      "name": "Human case of avian influenza in Washington",
-      "weight": 0.2,
-      "since": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-fridgeattack",
-      "area": "AI & tech",
-      "name": "Cyberattack on European supermarket refrigeration",
-      "weight": 0.2,
-      "since": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-bloodbank-cyber",
-      "area": "AI & tech",
-      "name": "Cyberattack on French blood banks",
-      "weight": 0.2,
-      "since": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-ukraine-bridge",
-      "area": "Nuclear",
-      "name": "Ukrainian strike on Kerch Bridge",
-      "weight": 0.1,
-      "since": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "status": "fading",
-      "delta": 0.0
-    }
-  ],
-  "generated_at": "2026-12-02T17:59:35+00:00",
-  "yesterday_lede": "The clock holds at 77.6 seconds: ebola deaths in the DRC have risen past 6,000 and health workers are being attacked.",
+  "generated_at": "2026-12-03T21:58:50+00:00",
+  "yesterday_lede": "The clock moves to 77.1 seconds, 0.5 closer to midnight than yesterday: severe winter storm flooding in Gaza and a massive Southern California storm add fresh extreme‑weather crises.",
   "chair": {
-    "lede": "The clock moves to 77.1 seconds, 0.5 closer to midnight than yesterday: severe winter storm flooding in Gaza and a massive Southern California storm add fresh extreme‑weather crises.",
+    "lede": "The clock moves to 76.8 seconds, 0.3 closer to midnight than yesterday: a fire‑suppression failure at a former nuclear‑weapons lab adds a fresh nuclear safety risk.",
     "body": [
-      "New climate headlines show a winter storm that flooded Gaza camps and a monster storm in Southern California that caused mudslides and widespread flooding, deepening the climate‑extreme pressure.",
-      "The Congo Ebola situation has worsened further as aid cuts and neglected infrastructure are reported, prompting a modest increase in the bio‑ebola weight.",
-      "AI developments include Amazon unveiling an open‑weight model and a lawsuit to bar Google’s Gemini tools in classrooms, raising both the AI‑misuse and AI‑litigation pressures."
+      "The AP report on a failed fire‑suppression system at a South Carolina laboratory on a former nuclear weapons site reveals a new safety gap not covered by existing pressures.",
+      "Record‑breaking El Niño impacts are reinforced by multiple headlines, justifying a modest increase to the climate‑extreme pressure.",
+      "All other listed pressures show no substantive change in the last 24 hours."
     ]
   },
   "experts": [
     {
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
-      "vote": "hold",
-      "say": "No new nuclear weapons development, test, or treaty change reported; existing pressures unchanged."
+      "vote": "worse",
+      "say": "Fire suppression system failure at a South Carolina lab on a former nuclear weapons site raises nuclear safety concerns, adding a new risk beyond existing pressures."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
       "vote": "worse",
-      "say": "Severe winter storms flooding Gaza camps and a massive Southern California storm with mudslides add fresh extreme‑weather crises, worsening the climate‑extreme pressure already tracked."
+      "say": "Record-breaking El Niño intensifies droughts and floods (22), November heat hit unprecedented levels (29), and extreme Australian summer warnings highlight worsening climate impacts (32). These new extremes deepen the existing climate‑extreme pressure."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
-      "vote": "worse",
-      "say": "Aid cuts and neglected infrastructure are worsening the Congo Ebola outbreak, deepening the existing bio‑ebola pressure."
+      "vote": "hold",
+      "say": "No new biological outbreak or lab safety incident was reported; the headlines focus on nuclear, climate and tech issues, leaving existing bio pressures unchanged."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
-      "vote": "worse",
-      "say": "Amazon announced a new open‑weight AI model (20) and parents filed a lawsuit to bar Google’s Gemini tools in classrooms (18), adding fresh AI misuse and litigation concerns."
+      "vote": "hold",
+      "say": "No new AI misuse, weaponization, or cyber‑attack incidents reported; the items are continuations of existing pressures."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
-      "vote": "worse",
-      "say": "UAE's withdrawal from the Sudan peace group threatens to stall negotiations and could worsen the Sudan conflict."
+      "vote": "hold",
+      "say": "No new war, treaty collapse, or major escalation appeared; recent strikes and drone incidents are continuations of existing conflicts."
     }
   ],
   "headlines": [
     {
-      "tag": "Climate",
-      "title": "Photos: Winter storm, flooding brings misery to millions in besieged Gaza",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/gallery/2026/12/2/photos-thousands-displaced-in-gaza-as-winter-storm-wreaks-havoc?traffic_source=rss"
+      "tag": "Nuclear",
+      "title": "Fire suppression system failed at a South Carolina lab on former nuclear weapons site, report finds",
+      "source": "AP",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy1Cam1LYjZ2X0NqZ2lnbk5TTndlQVhfVTlzVExWUGJDR3U2aGhMSkZuTkp0SGtGLXJ6ejhCNW8zeEExcWgxc2VUb1Flc2dyVnRkQmg0R1p0NHNuU2VpZEFYTmktb2J0M2xBbzRveHh1eGRwSWV4UzdjTldoMlFPblN6ZGxScDQ5QmdHckpIR1RQWDVWTjFlenVaOVk?oc=5"
     },
     {
       "tag": "Climate",
-      "title": "Massive Southern California storm unleashes mudslides and widespread flooding",
+      "title": "Record-breaking El Niño pushes global temperatures to new heights",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tag": "Climate",
+      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
+      "source": "NPR",
+      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+    },
+    {
+      "tag": "Climate",
+      "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
       "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261202-massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding"
-    },
-    {
-      "tag": "Bio",
-      "title": "Aid cuts, neglected infrastructure worsened Congo Ebola outbreak, Oxfam says",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOSzh1ejdrX1FsdG1xaEFYRjgzaC1kN2RsMS1DV0lsRXA4bC1DSmxNUUlVZVJjc0pkc0hIZW9hMy1DQ2pmMV9oTlBHZjY1bk95Q3hWcUlXSWticWFWM2pQNkM2M3ZjTEExaC1WNHAwT1RPZ0NKbkdONC1aRmZoa0VzWWt1cE05NHdNWVhySGl6Y2hhMUc4QmdibFZRV2M3Nkh5QklzQ0kzcTRJUXMtTXpuQzNpR1VKZ1k0TlBVT3Q2Vy1wbW15U0pYLUZaOVJIbGFFZmEzQURuTW8xbmpBSTF3?oc=5"
-    },
-    {
-      "tag": "AI & tech",
-      "title": "Parents sue Google to bar Gemini AI tools from classrooms",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd2x2UzRVRXE1OVJ4ajg0dWZDdzI0UUsyVDVad2F2alItY3k5NlQ1aFRHSFNfeW9aeGIzQ2JXWEdVSWJDUDBMb1ZxRGY2YmVpUnViSkxuUEZ3YzlzSFdwVC1EZFE3Q3NTSnpLOWxRMm53T3o1OUZBYnNHZV81MklIbjg3dGZqZWtjTDZBTUhqUDZ3bmg5TXhSQzVn?oc=5"
-    },
-    {
-      "tag": "AI & tech",
-      "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5"
-    },
-    {
-      "tag": "Geopolitics",
-      "title": "UAE pulls out of Sudan peace group as efforts to end war falter",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbERra1JLME1zWTJQZ0xKRHZQTG9aWTZYOE9zUDR1SmExR053Z0EzeUJqSXRCU1JSdnUxNHdrQmpYRFFLcnoxQmJxN2F5V05PZEdFRGNKMzR6bDVXYVl1X3hWSG44cUtFYWpSN0ZDYzRsWmJweDdGSFRtYWx3WkJlUTVScV9ZS2lDblg0bm9LeS1tQWhoX3NPTlZ6azdOVjBvRmNHRQ?oc=5"
+      "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer"
     }
   ]
 }
