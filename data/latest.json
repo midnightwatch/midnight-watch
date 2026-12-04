@@ -1,11 +1,143 @@
 {
   "sample": false,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "seconds": 76.8,
-  "previous": 77.1,
+  "previous": 76.8,
   "official_reset": false,
   "anchor": 85.0,
   "pressures": [
+    {
+      "id": "climate-extreme",
+      "area": "Climate",
+      "name": "New extreme weather events",
+      "weight": 3.0,
+      "since": "2026-11-02",
+      "last_seen": "2026-12-04",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-ebola",
+      "area": "Bio",
+      "name": "Ebola outbreak worsening in DR Congo",
+      "weight": 1.6,
+      "since": "2026-11-14",
+      "last_seen": "2026-12-04",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-misuse",
+      "area": "AI & tech",
+      "name": "AI cheating on national exam",
+      "weight": 0.6,
+      "since": "2026-11-16",
+      "last_seen": "2026-12-02",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-us-iran",
+      "area": "Nuclear",
+      "name": "US threats to resume attacks on Iran",
+      "weight": 0.5,
+      "since": "2026-11-05",
+      "last_seen": "2026-11-28",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-cyberalert",
+      "area": "AI & tech",
+      "name": "Fake nuclear/chemical emergency alerts",
+      "weight": 0.5,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-28",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-litigation",
+      "area": "AI & tech",
+      "name": "Lawsuits to freeze new AI models",
+      "weight": 0.5,
+      "since": "2026-11-13",
+      "last_seen": "2026-12-02",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-russia-satellite",
+      "area": "Nuclear",
+      "name": "Russia may launch nuclear‑armed satellite",
+      "weight": 0.3,
+      "since": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "geopolitics-houthi-missile",
+      "area": "Geopolitics",
+      "name": "Houthis launch missiles toward Riyadh",
+      "weight": 0.3,
+      "since": "2026-11-16",
+      "last_seen": "2026-11-16",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-anthrax",
+      "area": "Bio",
+      "name": "Anthrax outbreak in DR Congo wildlife",
+      "weight": 0.2,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-02",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-birdflu",
+      "area": "Bio",
+      "name": "Human case of avian influenza in Washington",
+      "weight": 0.2,
+      "since": "2026-11-03",
+      "last_seen": "2026-11-03",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-fridgeattack",
+      "area": "AI & tech",
+      "name": "Cyberattack on European supermarket refrigeration",
+      "weight": 0.2,
+      "since": "2026-11-03",
+      "last_seen": "2026-11-03",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-bloodbank-cyber",
+      "area": "AI & tech",
+      "name": "Cyberattack on French blood banks",
+      "weight": 0.2,
+      "since": "2026-11-05",
+      "last_seen": "2026-11-05",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-ukraine-bridge",
+      "area": "Nuclear",
+      "name": "Ukrainian strike on Kerch Bridge",
+      "weight": 0.1,
+      "since": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "status": "fading",
+      "delta": 0.0
+    }
+  ],
+  "pressures_before": [
     {
       "id": "climate-extreme",
       "area": "Climate",
@@ -137,146 +269,14 @@
       "delta": 0.0
     }
   ],
-  "pressures_before": [
-    {
-      "id": "climate-extreme",
-      "area": "Climate",
-      "name": "New extreme weather events",
-      "weight": 2.7,
-      "since": "2026-11-02",
-      "last_seen": "2026-12-02",
-      "status": "up",
-      "delta": 0.1
-    },
-    {
-      "id": "bio-ebola",
-      "area": "Bio",
-      "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 1.6,
-      "since": "2026-11-14",
-      "last_seen": "2026-12-02",
-      "status": "up",
-      "delta": 0.1
-    },
-    {
-      "id": "ai-misuse",
-      "area": "AI & tech",
-      "name": "AI cheating on national exam",
-      "weight": 0.6,
-      "since": "2026-11-16",
-      "last_seen": "2026-12-02",
-      "status": "up",
-      "delta": 0.1
-    },
-    {
-      "id": "nuclear-us-iran",
-      "area": "Nuclear",
-      "name": "US threats to resume attacks on Iran",
-      "weight": 0.5,
-      "since": "2026-11-05",
-      "last_seen": "2026-11-28",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-cyberalert",
-      "area": "AI & tech",
-      "name": "Fake nuclear/chemical emergency alerts",
-      "weight": 0.5,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-28",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-litigation",
-      "area": "AI & tech",
-      "name": "Lawsuits to freeze new AI models",
-      "weight": 0.5,
-      "since": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "status": "up",
-      "delta": 0.2
-    },
-    {
-      "id": "nuclear-russia-satellite",
-      "area": "Nuclear",
-      "name": "Russia may launch nuclear‑armed satellite",
-      "weight": 0.3,
-      "since": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "geopolitics-houthi-missile",
-      "area": "Geopolitics",
-      "name": "Houthis launch missiles toward Riyadh",
-      "weight": 0.3,
-      "since": "2026-11-16",
-      "last_seen": "2026-11-16",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-anthrax",
-      "area": "Bio",
-      "name": "Anthrax outbreak in DR Congo wildlife",
-      "weight": 0.2,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-birdflu",
-      "area": "Bio",
-      "name": "Human case of avian influenza in Washington",
-      "weight": 0.2,
-      "since": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-fridgeattack",
-      "area": "AI & tech",
-      "name": "Cyberattack on European supermarket refrigeration",
-      "weight": 0.2,
-      "since": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-bloodbank-cyber",
-      "area": "AI & tech",
-      "name": "Cyberattack on French blood banks",
-      "weight": 0.2,
-      "since": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-ukraine-bridge",
-      "area": "Nuclear",
-      "name": "Ukrainian strike on Kerch Bridge",
-      "weight": 0.1,
-      "since": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "status": "fading",
-      "delta": 0.0
-    }
-  ],
-  "generated_at": "2026-12-03T21:58:50+00:00",
-  "yesterday_lede": "The clock moves to 77.1 seconds, 0.5 closer to midnight than yesterday: severe winter storm flooding in Gaza and a massive Southern California storm add fresh extreme‑weather crises.",
+  "generated_at": "2026-12-04T11:25:48+00:00",
+  "yesterday_lede": "The clock moves to 76.8 seconds, 0.3 closer to midnight than yesterday: a fire‑suppression failure at a former nuclear‑weapons lab adds a fresh nuclear safety risk.",
   "chair": {
-    "lede": "The clock moves to 76.8 seconds, 0.3 closer to midnight than yesterday: a fire‑suppression failure at a former nuclear‑weapons lab adds a fresh nuclear safety risk.",
+    "lede": "The clock holds at 76.8 seconds: a fatal fire at Russia's main nuclear research centre adds a fresh nuclear safety risk.",
     "body": [
-      "The AP report on a failed fire‑suppression system at a South Carolina laboratory on a former nuclear weapons site reveals a new safety gap not covered by existing pressures.",
-      "Record‑breaking El Niño impacts are reinforced by multiple headlines, justifying a modest increase to the climate‑extreme pressure.",
-      "All other listed pressures show no substantive change in the last 24 hours."
+      "Today's headlines report a deadly fire at Russia's primary nuclear research centre, killing five staff and prompting emergency alerts, which introduces a new nuclear safety concern not previously listed.",
+      "Severe floods in Nepal and a record heatwave in Sydney intensify the existing climate extreme weather pressure, warranting a modest increase.",
+      "The rollout of a trial Ebola vaccine in the Democratic Republic of Congo offers a tangible mitigation step, allowing a slight reduction in the Ebola outbreak pressure."
     ]
   },
   "experts": [
@@ -284,57 +284,75 @@
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
       "vote": "worse",
-      "say": "Fire suppression system failure at a South Carolina lab on a former nuclear weapons site raises nuclear safety concerns, adding a new risk beyond existing pressures."
+      "say": "A fire at Russia’s main nuclear research centre killed five staff, raising fresh nuclear safety concerns (see headlines 1 and 30)."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
       "vote": "worse",
-      "say": "Record-breaking El Niño intensifies droughts and floods (22), November heat hit unprecedented levels (29), and extreme Australian summer warnings highlight worsening climate impacts (32). These new extremes deepen the existing climate‑extreme pressure."
+      "say": "Severe floods in Nepal left thousands missing and a record heatwave in Sydney intensified bushfire risk, adding fresh extreme‑weather crises to the existing climate pressure."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
-      "vote": "hold",
-      "say": "No new biological outbreak or lab safety incident was reported; the headlines focus on nuclear, climate and tech issues, leaving existing bio pressures unchanged."
+      "vote": "better",
+      "say": "The introduction of a trial Ebola vaccine in the DRC offers a tangible step toward controlling the worsening Ebola outbreak already listed, easing the bio pressure."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
       "vote": "hold",
-      "say": "No new AI misuse, weaponization, or cyber‑attack incidents reported; the items are continuations of existing pressures."
+      "say": "No new AI misuse, weapon test, or significant mitigation reported; existing pressures unchanged."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
-      "vote": "hold",
-      "say": "No new war, treaty collapse, or major escalation appeared; recent strikes and drone incidents are continuations of existing conflicts."
+      "vote": "worse",
+      "say": "A fire at Russia’s main nuclear research centre killed five staff, raising fresh concerns about nuclear safety and accident risk (see headlines 1, 30, 38)."
     }
   ],
   "headlines": [
     {
       "tag": "Nuclear",
-      "title": "Fire suppression system failed at a South Carolina lab on former nuclear weapons site, report finds",
+      "title": "An emergency at Russia’s main nuclear research center leaves 5 dead",
       "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYy1Cam1LYjZ2X0NqZ2lnbk5TTndlQVhfVTlzVExWUGJDR3U2aGhMSkZuTkp0SGtGLXJ6ejhCNW8zeEExcWgxc2VUb1Flc2dyVnRkQmg0R1p0NHNuU2VpZEFYTmktb2J0M2xBbzRveHh1eGRwSWV4UzdjTldoMlFPblN6ZGxScDQ5QmdHckpIR1RQWDVWTjFlenVaOVk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
     },
     {
       "tag": "Climate",
-      "title": "Record-breaking El Niño pushes global temperatures to new heights",
-      "source": "BBC",
-      "url": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss"
+      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
+      "source": "AP",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5"
+    },
+    {
+      "tag": "Bio",
+      "title": "New hope in DRC after introduction of trial Ebola vaccine",
+      "source": "DW",
+      "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-world-4025-rdf"
     },
     {
       "tag": "Climate",
-      "title": "'Crazy' November record heat hit levels not expected until the 2030s",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/03/g-s1-156750/climate-november-record-heat"
+      "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWRJN1hvaUEweGJBX2swNDRROHlxTTdVS2lVc2VaX2NvSk43X3A0WXZlZmlrb0RIN2w5d1NmWllCLU9DVlMybHQzR0M2Tlk4eGNVOFphcmcwVENwdzN1cTZQOEpmVHRBQzFSMFVEbFNFSHBIcjN0UnpRaTZLaXlGN3FnNnpIdjBSZkRoc2ZDenV2V0FsS1dtajVvTWw0amlZeWRnNXZaNU45eGRYcjJXWmVFQ25WRUM5cVpodUFMMzZZckc4aXp6YjV3MA?oc=5"
     },
     {
-      "tag": "Climate",
-      "title": "Super El Niño and climate change fuel fears of extreme Australian summer",
+      "tag": "Nuclear",
+      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+    },
+    {
+      "tag": "Nuclear",
+      "title": "Live: Fire at Russian nuclear research centre kills five staff members",
       "source": "France 24",
-      "url": "https://www.france24.com/en/video/20261203-super-el-ni%C3%B1o-and-climate-change-fuel-fears-of-extreme-australian-summer"
+      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
+    },
+    {
+      "tag": "Climate",
+      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
     }
   ]
 }
