@@ -1,7 +1,7 @@
 {
   "sample": false,
-  "date": "2026-12-04",
-  "seconds": 76.8,
+  "date": "2026-12-05",
+  "seconds": 76.5,
   "previous": 76.8,
   "official_reset": false,
   "anchor": 85.0,
@@ -10,21 +10,21 @@
       "id": "climate-extreme",
       "area": "Climate",
       "name": "New extreme weather events",
-      "weight": 3.0,
+      "weight": 3.3,
       "since": "2026-11-02",
-      "last_seen": "2026-12-04",
-      "status": "same",
-      "delta": 0.0
+      "last_seen": "2026-12-05",
+      "status": "up",
+      "delta": 0.3
     },
     {
       "id": "bio-ebola",
       "area": "Bio",
       "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 1.6,
+      "weight": 1.3,
       "since": "2026-11-14",
-      "last_seen": "2026-12-04",
-      "status": "same",
-      "delta": 0.0
+      "last_seen": "2026-12-05",
+      "status": "down",
+      "delta": -0.3
     },
     {
       "id": "ai-misuse",
@@ -43,7 +43,7 @@
       "weight": 0.5,
       "since": "2026-11-05",
       "last_seen": "2026-11-28",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
     },
     {
@@ -53,7 +53,7 @@
       "weight": 0.5,
       "since": "2026-11-02",
       "last_seen": "2026-11-28",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
     },
     {
@@ -65,6 +65,16 @@
       "last_seen": "2026-12-02",
       "status": "same",
       "delta": 0.0
+    },
+    {
+      "id": "nuclear-china-satellite",
+      "area": "Nuclear",
+      "name": "China fires satellite weapon in space test",
+      "weight": 0.3,
+      "since": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "new",
+      "delta": 0.3
     },
     {
       "id": "nuclear-russia-satellite",
@@ -144,9 +154,9 @@
       "name": "New extreme weather events",
       "weight": 3.0,
       "since": "2026-11-02",
-      "last_seen": "2026-12-03",
-      "status": "up",
-      "delta": 0.3
+      "last_seen": "2026-12-04",
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "bio-ebola",
@@ -154,7 +164,7 @@
       "name": "Ebola outbreak worsening in DR Congo",
       "weight": 1.6,
       "since": "2026-11-14",
-      "last_seen": "2026-12-02",
+      "last_seen": "2026-12-04",
       "status": "same",
       "delta": 0.0
     },
@@ -269,60 +279,66 @@
       "delta": 0.0
     }
   ],
-  "generated_at": "2026-12-04T11:25:48+00:00",
-  "yesterday_lede": "The clock moves to 76.8 seconds, 0.3 closer to midnight than yesterday: a fire‑suppression failure at a former nuclear‑weapons lab adds a fresh nuclear safety risk.",
+  "generated_at": "2026-12-05T04:03:49+00:00",
+  "yesterday_lede": "The clock holds at 76.8 seconds: a fatal fire at Russia's main nuclear research centre adds a fresh nuclear safety risk.",
   "chair": {
-    "lede": "The clock holds at 76.8 seconds: a fatal fire at Russia's main nuclear research centre adds a fresh nuclear safety risk.",
+    "lede": "The clock moves to 76.5 seconds, 0.3 closer to midnight than yesterday: china's satellite weapon test adds a fresh nuclear‑space risk.",
     "body": [
-      "Today's headlines report a deadly fire at Russia's primary nuclear research centre, killing five staff and prompting emergency alerts, which introduces a new nuclear safety concern not previously listed.",
-      "Severe floods in Nepal and a record heatwave in Sydney intensify the existing climate extreme weather pressure, warranting a modest increase.",
-      "The rollout of a trial Ebola vaccine in the Democratic Republic of Congo offers a tangible mitigation step, allowing a slight reduction in the Ebola outbreak pressure."
+      "The Reuters report that China fired a satellite‑mounted weapon at a missile marks a new nuclear‑space development not covered by existing pressures.",
+      "Flooding in Gaza and a cholera surge in Somalia deepen climate‑driven health crises, worsening the climate‑extreme pressure.",
+      "A trial Ebola vaccine in the DRC offers hope, allowing a modest reduction in the Ebola outbreak pressure."
     ]
   },
   "experts": [
     {
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
-      "vote": "worse",
-      "say": "A fire at Russia’s main nuclear research centre killed five staff, raising fresh nuclear safety concerns (see headlines 1 and 30)."
+      "vote": "hold",
+      "say": "The recent blast at Russia’s nuclear research centre did not release radiation and adds no new weapon test or treaty change, so it does not alter existing pressures."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
       "vote": "worse",
-      "say": "Severe floods in Nepal left thousands missing and a record heatwave in Sydney intensified bushfire risk, adding fresh extreme‑weather crises to the existing climate pressure."
+      "say": "Flooding in Gaza worsens health risks for tent‑dwelling families and cholera cases surge in Somalia as El Niño floods deepen the health crisis, adding new climate‑driven threats."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
-      "vote": "better",
-      "say": "The introduction of a trial Ebola vaccine in the DRC offers a tangible step toward controlling the worsening Ebola outbreak already listed, easing the bio pressure."
+      "vote": "hold",
+      "say": "No new disease outbreak, lab incident, or antimicrobial threat reported; the court decision on vaccine exemptions does not add a new bio danger."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
       "vote": "hold",
-      "say": "No new AI misuse, weapon test, or significant mitigation reported; existing pressures unchanged."
+      "say": "The blast at Russia’s nuclear research centre (headlines 1,23,36,39,42) is a serious accident but does not introduce a new weapon test or treaty collapse, and similar nuclear safety incidents are already covered by existing pressures."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
       "vote": "worse",
-      "say": "A fire at Russia’s main nuclear research centre killed five staff, raising fresh concerns about nuclear safety and accident risk (see headlines 1, 30, 38)."
+      "say": "China's reported firing of a satellite weapon at a missile is a new weapon test, adding a fresh nuclear‑space risk (headline 11). This development escalates geopolitical tensions beyond the existing pressures."
     }
   ],
   "headlines": [
     {
       "tag": "Nuclear",
-      "title": "An emergency at Russia’s main nuclear research center leaves 5 dead",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+      "title": "EXCLUSIVE: China fired satellite weapon at missile in unprecedented space test, sources say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWNyQUxIU0VpSHM5V0d2dGV6Ry1ELVhGeXRiQmhhenBVNko4Q3F6bGJuNFZOVmp5OE1UUWRmcDk1dFRwZDktVDVYTTFzOEVnT2V2N1JLaGtkclFEV195LU13a3NYcldyY3NXVFNUSkoxb0pEZmFmNHpGMG1Fa2FEYURFaUdUcnFuX3NtbldLS2JEcmRCejhIS2pTWmgyeTBlLVlwX3pNei1WeDFZMmxUREEzQ0VlbG9pVFpxam1R?oc=5"
     },
     {
       "tag": "Climate",
-      "title": "Nepal declares thousands missing in August floods dead, clearing way for closure, death certificates",
+      "title": "As winter arrives, flooding in Gaza increases health risks for families living in tents",
       "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVjltMDJUaWhyeXB1TEljUTR5NWFwcEhZb2c5OU1PRlVQYkwtSzNaVzB4WEhEYzlOS0I2OFozU3E1NmRiY1lWd09GUXp3Wkdwb05QSW1VN2MtVEhRY282ZzhNWWdoTVRkX0kxRFRQY2Jqa3FqNWtuT2F6ZGp1b1NRcGMwYjZOTFFVbkE?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOVgyb3NEZlRUaC1fbVpYMTFxd2pYQXJicFJIWms1cjNTNWtPMThaaENIWVM4QjlrYk5QbFF6RlpCdW40aUhQNHpBQkVUNVVraEZzVS1YVGxNRXZrbnMwY0xrM2pYdjBWNHhGOFBmakdKRS1sYml3OGMxQm5SanlHWGFCMlBUR01laEVubmpqYnEzWFUtUDRsbw?oc=5"
+    },
+    {
+      "tag": "Climate",
+      "title": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+      "source": "UN News",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168932"
     },
     {
       "tag": "Bio",
@@ -331,28 +347,28 @@
       "url": "https://www.dw.com/en/new-hope-in-drc-after-introduction-of-trial-ebola-vaccine/a-80128409?maca=en-rss-en-world-4025-rdf"
     },
     {
-      "tag": "Climate",
-      "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
+      "tag": "Nuclear",
+      "title": "Blast at Russia’s main nuclear arms research center kills 5, but officials say no radiation leaked",
+      "source": "AP",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQnl5LXlEZGI0bERSN3owTUJEeHpidk95UzNhYzlSaFE0XzZ4VnNXekY4NURUYmNEMjZPZ3BnVkdfYjZpcHFPUUpJT3BodnRwdzFYdmlodG1LVXR0SUY5SVZPb2sxanZIU3VWZVFEd0JqbHlFRWxrWFJodE1UU2xMYy0yU2VJcDJ3?oc=5"
+    },
+    {
+      "tag": "Nuclear",
+      "title": "Five dead at Russian nuclear arms research facility after ammunition explosion",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWRJN1hvaUEweGJBX2swNDRROHlxTTdVS2lVc2VaX2NvSk43X3A0WXZlZmlrb0RIN2w5d1NmWllCLU9DVlMybHQzR0M2Tlk4eGNVOFphcmcwVENwdzN1cTZQOEpmVHRBQzFSMFVEbFNFSHBIcjN0UnpRaTZLaXlGN3FnNnpIdjBSZkRoc2ZDenV2V0FsS1dtajVvTWw0amlZeWRnNXZaNU45eGRYcjJXWmVFQ25WRUM5cVpodUFMMzZZckc4aXp6YjV3MA?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWjRRZU9oOWdBVjluaUtFUjRKYWctR25lQ1R0SFp2bXVnbWhiRUNxd1Y5dlFSa05XbmxpSFZOVjNuWFp2TUludzJmQkVyY3IwSExxaWgxM2QwRUJZaGN5OUtNTDhBZmtWT0hlUWZsWmU1ZmQyR3ZkVGUwVm5ZNWhMblhnMmNlenBBRFRudW1jdUhYU05ZSEh5cEhhRWlRd09BMldxc2hjaFI3S3BveXJQZFh4NGQ0V2dDTkwtaw?oc=5"
     },
     {
       "tag": "Nuclear",
-      "title": "Fire at Russian nuclear research centre kills five, no wider risk reported",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss"
+      "title": "Five killed in explosion at Russian nuclear centre, officials say",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss"
     },
     {
       "tag": "Nuclear",
-      "title": "Live: Fire at Russian nuclear research centre kills five staff members",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/europe/20261204-live-russia-hits-power-substations-around-kyiv-and-dnipro-in-overnight-strikes"
-    },
-    {
-      "tag": "Climate",
-      "title": "Sydney bakes in first major heatwave of Australia’s bushfire season",
-      "source": "Al Jazeera",
-      "url": "https://www.aljazeera.com/news/2026/12/4/sydney-bakes-in-first-major-heatwave-of-australias-bushfire-season?traffic_source=rss"
+      "title": "What we know about deadly accident at Russian nuclear centre",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
