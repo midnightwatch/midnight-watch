@@ -1,11 +1,293 @@
 {
   "sample": false,
-  "date": "2026-12-17",
-  "seconds": 72.1,
-  "previous": 72.2,
+  "date": "2026-12-18",
+  "seconds": 71.6,
+  "previous": 72.1,
   "official_reset": false,
   "anchor": 85.0,
   "pressures": [
+    {
+      "id": "climate-extreme",
+      "area": "Climate",
+      "name": "New extreme weather and coral bleaching impacts",
+      "weight": 4.0,
+      "since": "2026-11-02",
+      "last_seen": "2026-12-18",
+      "status": "down",
+      "delta": -0.2
+    },
+    {
+      "id": "ai-misuse",
+      "area": "AI & tech",
+      "name": "AI cheating on national exam",
+      "weight": 1.0,
+      "since": "2026-11-16",
+      "last_seen": "2026-12-18",
+      "status": "up",
+      "delta": 0.3
+    },
+    {
+      "id": "geopolitics-hormuz-mine",
+      "area": "Geopolitics",
+      "name": "Iran reports oil tankers struck mines in Strait of Hormuz",
+      "weight": 0.8,
+      "since": "2026-12-08",
+      "last_seen": "2026-12-18",
+      "status": "up",
+      "delta": 0.2
+    },
+    {
+      "id": "bio-ebola",
+      "area": "Bio",
+      "name": "Ebola outbreak worsening in DR Congo",
+      "weight": 0.8,
+      "since": "2026-11-14",
+      "last_seen": "2026-12-08",
+      "status": "fading",
+      "delta": -0.1
+    },
+    {
+      "id": "geopolitics-houthi-missile",
+      "area": "Geopolitics",
+      "name": "Houthis launch missiles toward Riyadh",
+      "weight": 0.8,
+      "since": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-nk-missiles",
+      "area": "Nuclear",
+      "name": "North Korea resumes missile tests",
+      "weight": 0.8,
+      "since": "2026-12-10",
+      "last_seen": "2026-12-16",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-us-iran",
+      "area": "Nuclear",
+      "name": "US threats to resume attacks on Iran",
+      "weight": 0.7,
+      "since": "2026-11-05",
+      "last_seen": "2026-12-13",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-cyberalert",
+      "area": "AI & tech",
+      "name": "Fake nuclear/chemical emergency alerts",
+      "weight": 0.5,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-28",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-litigation",
+      "area": "AI & tech",
+      "name": "Lawsuits to freeze new AI models",
+      "weight": 0.5,
+      "since": "2026-11-13",
+      "last_seen": "2026-12-02",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-us-saudi",
+      "area": "Nuclear",
+      "name": "US‑Saudi nuclear cooperation risk",
+      "weight": 0.3,
+      "since": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "status": "new",
+      "delta": 0.3
+    },
+    {
+      "id": "ai-weaponization",
+      "area": "AI & tech",
+      "name": "Record arms industry revenues, military AI growth",
+      "weight": 0.3,
+      "since": "2026-12-08",
+      "last_seen": "2026-12-08",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-china-satellite",
+      "area": "Nuclear",
+      "name": "China fires satellite weapon in space test",
+      "weight": 0.3,
+      "since": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-russia-satellite",
+      "area": "Nuclear",
+      "name": "Russia may launch nuclear‑armed satellite",
+      "weight": 0.3,
+      "since": "2026-11-24",
+      "last_seen": "2026-11-24",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-fridgeattack",
+      "area": "AI & tech",
+      "name": "Cyberattack on European supermarket refrigeration",
+      "weight": 0.3,
+      "since": "2026-11-03",
+      "last_seen": "2026-12-15",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "climate-ukraine-farmers",
+      "area": "Climate",
+      "name": "Ukraine farmers face perfect storm of climate risks",
+      "weight": 0.2,
+      "since": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-russia-plant",
+      "area": "Nuclear",
+      "name": "Russian nuclear plant blast kills scientists",
+      "weight": 0.2,
+      "since": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-anthrax",
+      "area": "Bio",
+      "name": "Anthrax outbreak in DR Congo wildlife",
+      "weight": 0.2,
+      "since": "2026-11-02",
+      "last_seen": "2026-11-02",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-birdflu",
+      "area": "Bio",
+      "name": "Human case of avian influenza in Washington",
+      "weight": 0.2,
+      "since": "2026-11-03",
+      "last_seen": "2026-11-03",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-bloodbank-cyber",
+      "area": "AI & tech",
+      "name": "Cyberattack on French blood banks",
+      "weight": 0.2,
+      "since": "2026-11-05",
+      "last_seen": "2026-11-05",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-russia-cyber",
+      "area": "AI & tech",
+      "name": "Russian‑backed cyberattack on UK energy sector",
+      "weight": 0.2,
+      "since": "2026-12-14",
+      "last_seen": "2026-12-15",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "climate-nomads",
+      "area": "Climate",
+      "name": "Nomadic livelihoods threatened in Western Sahara",
+      "weight": 0.1,
+      "since": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "climate-amazon-deforestation",
+      "area": "Climate",
+      "name": "Death of Amazon defender highlights deforestation risk",
+      "weight": 0.1,
+      "since": "2026-12-15",
+      "last_seen": "2026-12-15",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-measles-amish",
+      "area": "Bio",
+      "name": "Measles outbreak in US Amish community",
+      "weight": 0.1,
+      "since": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "geopolitics-iran-drone",
+      "area": "Geopolitics",
+      "name": "Iran drone attack on Kuwaiti US‑used air base",
+      "weight": 0.1,
+      "since": "2026-12-14",
+      "last_seen": "2026-12-14",
+      "status": "same",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-polio-afghanistan",
+      "area": "Bio",
+      "name": "Taliban ban on women polio vaccinators",
+      "weight": 0.1,
+      "since": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "ai-china-sub",
+      "area": "AI & tech",
+      "name": "OpenAI establishes China subsidiary",
+      "weight": 0.1,
+      "since": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "bio-nipah",
+      "area": "Bio",
+      "name": "Nipah virus outbreak in India",
+      "weight": 0.1,
+      "since": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "status": "fading",
+      "delta": 0.0
+    },
+    {
+      "id": "nuclear-ukraine-bridge",
+      "area": "Nuclear",
+      "name": "Ukrainian strike on Kerch Bridge",
+      "weight": 0.1,
+      "since": "2026-11-18",
+      "last_seen": "2026-11-18",
+      "status": "fading",
+      "delta": 0.0
+    }
+  ],
+  "pressures_before": [
     {
       "id": "climate-extreme",
       "area": "Climate",
@@ -277,286 +559,14 @@
       "delta": 0.0
     }
   ],
-  "pressures_before": [
-    {
-      "id": "climate-extreme",
-      "area": "Climate",
-      "name": "New extreme weather events",
-      "weight": 3.9,
-      "since": "2026-11-02",
-      "last_seen": "2026-12-13",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-ebola",
-      "area": "Bio",
-      "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 1.0,
-      "since": "2026-11-14",
-      "last_seen": "2026-12-08",
-      "status": "fading",
-      "delta": -0.1
-    },
-    {
-      "id": "ai-misuse",
-      "area": "AI & tech",
-      "name": "AI cheating on national exam",
-      "weight": 0.8,
-      "since": "2026-11-16",
-      "last_seen": "2026-12-10",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "geopolitics-houthi-missile",
-      "area": "Geopolitics",
-      "name": "Houthis launch missiles toward Riyadh",
-      "weight": 0.8,
-      "since": "2026-11-16",
-      "last_seen": "2026-12-12",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-nk-missiles",
-      "area": "Nuclear",
-      "name": "North Korea resumes missile tests",
-      "weight": 0.8,
-      "since": "2026-12-10",
-      "last_seen": "2026-12-16",
-      "status": "up",
-      "delta": 0.3
-    },
-    {
-      "id": "nuclear-us-iran",
-      "area": "Nuclear",
-      "name": "US threats to resume attacks on Iran",
-      "weight": 0.7,
-      "since": "2026-11-05",
-      "last_seen": "2026-12-13",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "geopolitics-hormuz-mine",
-      "area": "Geopolitics",
-      "name": "Iran reports oil tankers struck mines in Strait of Hormuz",
-      "weight": 0.6,
-      "since": "2026-12-08",
-      "last_seen": "2026-12-16",
-      "status": "up",
-      "delta": 0.3
-    },
-    {
-      "id": "ai-cyberalert",
-      "area": "AI & tech",
-      "name": "Fake nuclear/chemical emergency alerts",
-      "weight": 0.5,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-28",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-litigation",
-      "area": "AI & tech",
-      "name": "Lawsuits to freeze new AI models",
-      "weight": 0.5,
-      "since": "2026-11-13",
-      "last_seen": "2026-12-02",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-weaponization",
-      "area": "AI & tech",
-      "name": "Record arms industry revenues, military AI growth",
-      "weight": 0.3,
-      "since": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-china-satellite",
-      "area": "Nuclear",
-      "name": "China fires satellite weapon in space test",
-      "weight": 0.3,
-      "since": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-russia-satellite",
-      "area": "Nuclear",
-      "name": "Russia may launch nuclear‑armed satellite",
-      "weight": 0.3,
-      "since": "2026-11-24",
-      "last_seen": "2026-11-24",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-fridgeattack",
-      "area": "AI & tech",
-      "name": "Cyberattack on European supermarket refrigeration",
-      "weight": 0.3,
-      "since": "2026-11-03",
-      "last_seen": "2026-12-15",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "climate-ukraine-farmers",
-      "area": "Climate",
-      "name": "Ukraine farmers face perfect storm of climate risks",
-      "weight": 0.2,
-      "since": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-russia-plant",
-      "area": "Nuclear",
-      "name": "Russian nuclear plant blast kills scientists",
-      "weight": 0.2,
-      "since": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-anthrax",
-      "area": "Bio",
-      "name": "Anthrax outbreak in DR Congo wildlife",
-      "weight": 0.2,
-      "since": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-birdflu",
-      "area": "Bio",
-      "name": "Human case of avian influenza in Washington",
-      "weight": 0.2,
-      "since": "2026-11-03",
-      "last_seen": "2026-11-03",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-bloodbank-cyber",
-      "area": "AI & tech",
-      "name": "Cyberattack on French blood banks",
-      "weight": 0.2,
-      "since": "2026-11-05",
-      "last_seen": "2026-11-05",
-      "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-russia-cyber",
-      "area": "AI & tech",
-      "name": "Russian‑backed cyberattack on UK energy sector",
-      "weight": 0.2,
-      "since": "2026-12-14",
-      "last_seen": "2026-12-15",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "climate-nomads",
-      "area": "Climate",
-      "name": "Nomadic livelihoods threatened in Western Sahara",
-      "weight": 0.1,
-      "since": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "climate-amazon-deforestation",
-      "area": "Climate",
-      "name": "Death of Amazon defender highlights deforestation risk",
-      "weight": 0.1,
-      "since": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-measles-amish",
-      "area": "Bio",
-      "name": "Measles outbreak in US Amish community",
-      "weight": 0.1,
-      "since": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "geopolitics-iran-drone",
-      "area": "Geopolitics",
-      "name": "Iran drone attack on Kuwaiti US‑used air base",
-      "weight": 0.1,
-      "since": "2026-12-14",
-      "last_seen": "2026-12-14",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-polio-afghanistan",
-      "area": "Bio",
-      "name": "Taliban ban on women polio vaccinators",
-      "weight": 0.1,
-      "since": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-china-sub",
-      "area": "AI & tech",
-      "name": "OpenAI establishes China subsidiary",
-      "weight": 0.1,
-      "since": "2026-12-11",
-      "last_seen": "2026-12-11",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "bio-nipah",
-      "area": "Bio",
-      "name": "Nipah virus outbreak in India",
-      "weight": 0.1,
-      "since": "2026-12-10",
-      "last_seen": "2026-12-10",
-      "status": "same",
-      "delta": 0.0
-    },
-    {
-      "id": "nuclear-ukraine-bridge",
-      "area": "Nuclear",
-      "name": "Ukrainian strike on Kerch Bridge",
-      "weight": 0.1,
-      "since": "2026-11-18",
-      "last_seen": "2026-11-18",
-      "status": "fading",
-      "delta": 0.0
-    }
-  ],
-  "generated_at": "2026-12-17T03:00:03+00:00",
-  "yesterday_lede": "The clock moves to 72.2 seconds, 0.5 closer to midnight than yesterday: a new climate‑linked humanitarian crisis in Sudan has emerged.",
+  "generated_at": "2026-12-18T01:56:06+00:00",
+  "yesterday_lede": "The clock moves to 72.1 seconds, 0.1 closer to midnight than yesterday: new severe climate impacts in Sudan and imminent mass coral bleaching raise climate risk.",
   "chair": {
-    "lede": "The clock moves to 72.1 seconds, 0.1 closer to midnight than yesterday: new severe climate impacts in Sudan and imminent mass coral bleaching raise climate risk.",
+    "lede": "The clock moves to 71.6 seconds, 0.5 closer to midnight than yesterday: aI‑enabled hacking surge adds fresh misuse risk.",
     "body": [
-      "Sudan's drought‑driven child deaths and projected mass coral bleaching add fresh, serious climate threats beyond the existing extreme‑weather pressure.",
-      "These developments justify increasing the climate‑extreme pressure and creating a new, modest nuclear proliferation pressure from Turkey's missile talks.",
-      "No other pressures changed; existing threats remain at their current levels."
+      "A BBC report highlighted a dramatic rise in AI‑powered cyber attacks, prompting an increase in the AI misuse pressure.",
+      "The Trump‑Saudi nuclear deal introduced a new proliferation concern, leading to a new nuclear pressure.",
+      "Positive disbursements from UN loss‑and‑damage and a new climate fund slightly eased climate pressure, while Iran’s intensified attacks on oil tankers raised Hormuz tension."
     ]
   },
   "experts": [
@@ -564,75 +574,69 @@
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
       "vote": "worse",
-      "say": "Turkey discussing offloading Russian missiles to Indonesia adds a new proliferation risk, worsening nuclear tensions."
+      "say": "Trump pushes a Saudi nuclear deal, raising proliferation concerns and adding a new nuclear cooperation risk."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
-      "vote": "worse",
-      "say": "Mass coral bleaching projected for the next six months and Sudan's drought‑driven child deaths highlight new severe climate impacts, worsening the existing extreme‑weather pressure."
+      "vote": "better",
+      "say": "UN loss and damage fund disburses cash to five vulnerable countries, and a new climate fund approves its first $84 million tranche, providing concrete mitigation support."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
       "vote": "hold",
-      "say": "No new outbreak, lab incident, or antimicrobial resistance development reported in the last 24 hours."
+      "say": "No new disease outbreak or bio‑security incident reported; the only relevant item is the worsening conflict in DR Congo affecting Ebola zones, which is already covered by the existing bio‑ebola pressure."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
-      "vote": "hold",
-      "say": "No new AI/tech threat or easing emerged; recent lawsuits and settlements continue existing pressures."
+      "vote": "worse",
+      "say": "AI‑enabled hacking is exploding, with a new AI tool supercharging attacks on services and big brands, adding a fresh AI misuse risk."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
-      "vote": "hold",
-      "say": "No new war, treaty collapse, or major incident appeared; the headlines repeat existing pressures (e.g., North Korea missile launch without adding fresh danger."
+      "vote": "worse",
+      "say": "Iran's attacks on at least eight oil tankers heighten the Hormuz tension, worsening the existing geopolitics‑hormuz‑mine pressure."
     }
   ],
   "headlines": [
     {
-      "tag": "Climate",
-      "title": "Sudanese mothers despair as hungry children die in a country upended by war and drought",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWXkzajAzVG5oWGxTSzJNMkRQTUhCanB0UXNKQWJuOFpNWW1YR3dNbGxKczhSU1kyOWh3WUJJVW9zc1FiOTJxeXZTcVp4NWx2eWJYbGxXQWFOckJSYlB6OXhSZHppMmFHazBGRTVsU1JTNDFCMDJ0SG5VUmIweXJQNEVxU2IteHFRbzA0?oc=5"
-    },
-    {
-      "tag": "Climate",
-      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months"
-    },
-    {
       "tag": "Nuclear",
-      "title": "Turkey in talks with Indonesia to offload Russian missiles, Erdogan says",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVFFDa1laQzB4Yi1xOU5PUEFmVWZFWTNVZjY5QjIzM0dQVkdkeWREVmdyZmF3R0Etb0N3WUdVMGpfeTlJTUhUc1NWSDNuN2ZxV2VJLTM3YVNxaWtzRjVhSGhVbW42YnROaEg3ODdBczZiWjZNTDUzcnJuOHdSZ0YtV20zMDdraFBPVWl6QkVWUk1ldlhqbDk5QjhwTk9WVXc?oc=5"
-    },
-    {
-      "tag": "Climate",
-      "title": "Fragile coral reefs face mass bleaching as El Nino fuels ocean warming",
-      "source": "France 24",
-      "url": "https://www.france24.com/en/environment/20261217-coral-reefs-mass-bleaching-el-nino-ocean-warming"
-    },
-    {
-      "tag": "AI & tech",
-      "title": "4 states sue AI companies to require safety measures before release of ‘high-risk’ models",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQam04emFTQWljRFZ3MUg1dkVlWlVoX0poVzk2OVBhUmJJM2dEb0Rla0QwUGhrSlJ6Q3l3OUItbXFYYktOQm1lV1RORU81eU9mbmJ3TU53YXVjczF2bFJINmhCZ0xad2kwa1FPRnVkS2xaUHQ4Z09BMHpCdHd3ODcyQVA1WjFCRkQ4V3h3Wm1SU196Nm1tWUJkbURIaTc3OUxPWWpaS3V5cHlmZjg?oc=5"
-    },
-    {
-      "tag": "AI & tech",
-      "title": "Four US states sue American, Chinese AI giants, demand independent safety oversight",
+      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQkZnZHJZUnFxT1hHbVRoQ3NDQTEwUlRpakhackRZM3lOcXdCYkZrOXJHMEduX1JLM2Q1dlJkLUJfcC12cjFDNUZqRFFfVXFUWlJoM1FIcmxudXBQeXlhWENHb2NJRHFVZWhWRlVDdHYyRnZab0drMTJKRTBrXzRITzl3UGphRmU3ZnZjY19Hb1FZNGZfTmxVVGIzYnctaWgwQXZ1azY3ZnBGcXltTFpGajdvWWlLQll0ZHBfclFSWnd6dw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5"
     },
     {
-      "tag": "Nuclear",
-      "title": "North Korea again launches ballistic missile toward the sea",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaWZNZU9xMVJEdl9XRFR0VVBWLUtYdmV6Qjk0VUU5aXJfRHQ5QW9rYXBfcnhwOXA3YVN1YWlSRmRRNUZCQkJ4c0lJaTRrZ0pGN3RiZnFoNHlxRnlCRnFXNmlwaS11UDJ2VHdKNnhnZnBjZnZPczhfaUk1cXBYLWkxa2k4YXh6X0pvUEtxemx5TmNKZjFfUFB3Zw?oc=5"
+      "tag": "Climate",
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tag": "Climate",
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss"
+    },
+    {
+      "tag": "AI & tech",
+      "title": "'Chaos phase of cyber security is here' - how one AI tool is supercharging hacking",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tag": "Geopolitics",
+      "title": "Iran hits at least eight oil tankers in a day, sources say",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5"
+    },
+    {
+      "tag": "Bio",
+      "title": "DR Congo: Uvira residents face growing disruption as fighting escalates",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/video/20261217-dr-congo-uvira-residents-face-growing-disruption-as-fighting-escalates"
     }
   ]
 }
