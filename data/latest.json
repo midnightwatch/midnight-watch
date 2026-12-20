@@ -1,8 +1,8 @@
 {
   "sample": false,
-  "date": "2026-12-19",
-  "seconds": 71.8,
-  "previous": 71.6,
+  "date": "2026-12-20",
+  "seconds": 71.5,
+  "previous": 71.8,
   "official_reset": false,
   "anchor": 85.0,
   "pressures": [
@@ -10,11 +10,11 @@
       "id": "climate-extreme",
       "area": "Climate",
       "name": "New extreme weather and coral bleaching impacts",
-      "weight": 4.0,
+      "weight": 4.3,
       "since": "2026-11-02",
-      "last_seen": "2026-12-18",
-      "status": "same",
-      "delta": 0.0
+      "last_seen": "2026-12-20",
+      "status": "up",
+      "delta": 0.3
     },
     {
       "id": "ai-misuse",
@@ -47,20 +47,10 @@
       "delta": 0.0
     },
     {
-      "id": "bio-ebola",
-      "area": "Bio",
-      "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 0.7,
-      "since": "2026-11-14",
-      "last_seen": "2026-12-08",
-      "status": "fading",
-      "delta": -0.1
-    },
-    {
       "id": "geopolitics-houthi-missile",
       "area": "Geopolitics",
       "name": "Houthis launch missiles toward Riyadh",
-      "weight": 0.7,
+      "weight": 0.6,
       "since": "2026-11-16",
       "last_seen": "2026-12-12",
       "status": "fading",
@@ -70,11 +60,21 @@
       "id": "nuclear-us-iran",
       "area": "Nuclear",
       "name": "US threats to resume attacks on Iran",
-      "weight": 0.7,
+      "weight": 0.6,
       "since": "2026-11-05",
       "last_seen": "2026-12-13",
-      "status": "same",
-      "delta": 0.0
+      "status": "fading",
+      "delta": -0.1
+    },
+    {
+      "id": "ai-fridgeattack",
+      "area": "AI & tech",
+      "name": "Cyberattack on European supermarket refrigeration",
+      "weight": 0.5,
+      "since": "2026-11-03",
+      "last_seen": "2026-12-20",
+      "status": "up",
+      "delta": 0.2
     },
     {
       "id": "ai-cyberalert",
@@ -95,6 +95,26 @@
       "last_seen": "2026-12-02",
       "status": "fading",
       "delta": 0.0
+    },
+    {
+      "id": "bio-ebola",
+      "area": "Bio",
+      "name": "Ebola outbreak worsening in DR Congo",
+      "weight": 0.4,
+      "since": "2026-11-14",
+      "last_seen": "2026-12-20",
+      "status": "down",
+      "delta": -0.3
+    },
+    {
+      "id": "geopolitics-gaza-ceasefire",
+      "area": "Geopolitics",
+      "name": "Hamas says Israel violated Gaza ceasefire",
+      "weight": 0.3,
+      "since": "2026-12-20",
+      "last_seen": "2026-12-20",
+      "status": "new",
+      "delta": 0.3
     },
     {
       "id": "nuclear-us-saudi",
@@ -134,16 +154,6 @@
       "since": "2026-11-24",
       "last_seen": "2026-11-24",
       "status": "fading",
-      "delta": 0.0
-    },
-    {
-      "id": "ai-fridgeattack",
-      "area": "AI & tech",
-      "name": "Cyberattack on European supermarket refrigeration",
-      "weight": 0.3,
-      "since": "2026-11-03",
-      "last_seen": "2026-12-15",
-      "status": "same",
       "delta": 0.0
     },
     {
@@ -295,8 +305,8 @@
       "weight": 4.0,
       "since": "2026-11-02",
       "last_seen": "2026-12-18",
-      "status": "down",
-      "delta": -0.2
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "ai-misuse",
@@ -305,8 +315,8 @@
       "weight": 1.0,
       "since": "2026-11-16",
       "last_seen": "2026-12-18",
-      "status": "up",
-      "delta": 0.3
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "geopolitics-hormuz-mine",
@@ -315,26 +325,6 @@
       "weight": 0.8,
       "since": "2026-12-08",
       "last_seen": "2026-12-18",
-      "status": "up",
-      "delta": 0.2
-    },
-    {
-      "id": "bio-ebola",
-      "area": "Bio",
-      "name": "Ebola outbreak worsening in DR Congo",
-      "weight": 0.8,
-      "since": "2026-11-14",
-      "last_seen": "2026-12-08",
-      "status": "fading",
-      "delta": -0.1
-    },
-    {
-      "id": "geopolitics-houthi-missile",
-      "area": "Geopolitics",
-      "name": "Houthis launch missiles toward Riyadh",
-      "weight": 0.8,
-      "since": "2026-11-16",
-      "last_seen": "2026-12-12",
       "status": "same",
       "delta": 0.0
     },
@@ -347,6 +337,26 @@
       "last_seen": "2026-12-16",
       "status": "same",
       "delta": 0.0
+    },
+    {
+      "id": "bio-ebola",
+      "area": "Bio",
+      "name": "Ebola outbreak worsening in DR Congo",
+      "weight": 0.7,
+      "since": "2026-11-14",
+      "last_seen": "2026-12-08",
+      "status": "fading",
+      "delta": -0.1
+    },
+    {
+      "id": "geopolitics-houthi-missile",
+      "area": "Geopolitics",
+      "name": "Houthis launch missiles toward Riyadh",
+      "weight": 0.7,
+      "since": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "status": "fading",
+      "delta": -0.1
     },
     {
       "id": "nuclear-us-iran",
@@ -385,8 +395,8 @@
       "weight": 0.3,
       "since": "2026-12-18",
       "last_seen": "2026-12-18",
-      "status": "new",
-      "delta": 0.3
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "ai-weaponization",
@@ -569,14 +579,15 @@
       "delta": 0.0
     }
   ],
-  "generated_at": "2026-12-19T01:53:55+00:00",
-  "yesterday_lede": "The clock moves to 71.6 seconds, 0.5 closer to midnight than yesterday: aI‑enabled hacking surge adds fresh misuse risk.",
+  "generated_at": "2026-12-20T01:40:58+00:00",
+  "yesterday_lede": "The clock moves to 71.8 seconds, 0.2 further from midnight than yesterday: a new cholera outbreak in Mozambique adds a fresh infectious‑disease threat and AI‑powered toys with harmful content create a new misuse risk.",
   "chair": {
-    "lede": "The clock moves to 71.8 seconds, 0.2 further from midnight than yesterday: a new cholera outbreak in Mozambique adds a fresh infectious‑disease threat and AI‑powered toys with harmful content create a new misuse risk.",
+    "lede": "The clock moves to 71.5 seconds, 0.3 closer to midnight than yesterday: escalation of the Gaza ceasefire breach adds a fresh geopolitical danger.",
     "body": [
-      "The AP report of a cholera outbreak in central Mozambique hospitalising 150 people and WHO warning of a possible spread across Africa (headline 3) introduces a new biological danger not previously tracked, prompting the addition of a modest pressure.",
-      "Major US retailers pulling AI chatbot toys after tests revealed sexual talk and dangerous advice (headline 13) represents a new form of AI misuse beyond the existing exam‑cheating issue, leading to a separate pressure for toy‑related misuse.",
-      "No other headlines indicated significant changes to existing nuclear, climate, or geopolitical pressures, so those remain unchanged."
+      "Heavy rains in Ecuador, a severe drought in Fiji, and a second national grid collapse in Nigeria have intensified climate‑related threats, prompting a modest increase to the climate‑extreme pressure.",
+      "The WHO chief’s visit to eastern Congo offers hope for a truce that could improve the Ebola response, allowing the Ebola pressure to be reduced.",
+      "A cyberattack on Spain’s rail operator that exposed personal data adds a new infrastructure‑security risk, raising the AI‑fridgeattack pressure.",
+      "A senior Hamas official’s accusation that Israel has violated the Gaza ceasefire signals a worsening of the conflict, creating a new geopolitical pressure."
     ]
   },
   "experts": [
@@ -584,69 +595,69 @@
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
       "vote": "hold",
-      "say": "No new nuclear weapons developments, tests, treaty changes, or safety incidents reported in the latest headlines; existing pressures remain unchanged."
+      "say": "No new nuclear weapons development, test, treaty change, or plant safety incident reported in the last 24 hours, so the nuclear pressure remains unchanged."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
-      "vote": "better",
-      "say": "The DRC’s 2035 pledge to cut emissions by 21% shows a concrete climate‑policy advance, while concerns over fossil‑fuel‑powered data centers in Brazil highlight ongoing risk but no new worsening event."
+      "vote": "worse",
+      "say": "Heavy rains in Ecuador cause deadly flooding, Fiji’s El Niño‑driven severe drought extends its disaster state, and Nigeria suffers a second national grid collapse amid war and drought, deepening food crisis. These new climate‑driven crises add fresh pressure."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
-      "vote": "worse",
-      "say": "A cholera outbreak in central Mozambique hospitalizes 150 people and WHO warns it could spread across Africa, adding a new infectious disease threat (3)."
+      "vote": "better",
+      "say": "WHO chief’s visit to eastern Congo aims to secure a truce, which could improve the Ebola response and ease the existing outbreak pressure (2)."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
       "vote": "worse",
-      "say": "Major US retailers pulled AI chatbot toys after tests showed they gave sexual talk and dangerous advice, a new misuse incident beyond the existing exam‑cheating pressure."
+      "say": "A new cyberattack on Spain's rail operator compromised personal data, adding a fresh infrastructure threat (headline 9)."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
-      "vote": "hold",
-      "say": "Today's headlines report power cuts in occupied Ukrainian territories and another Ukrainian strike on the Kerch Bridge, but these are continuations of existing conflicts already reflected in the open pressures."
+      "vote": "worse",
+      "say": "Senior Hamas official says Israel violated ceasefire commitments, indicating escalation in Gaza (40)."
     }
   ],
   "headlines": [
     {
-      "tag": "Bio",
-      "title": "Cholera outbreak in central Mozambique leaves 150 hospitalized as WHO warns of wider Africa surge",
+      "tag": "Climate",
+      "title": "Ecuador searches for the missing after heavy rains turbocharged by El Niño unleash deadly flooding",
       "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcVAycDItTU4xdl9EOW9JaHBLYy1CS1JTemthUHlEVV9PbFNRbnhuOU9QVWUyc19WMWVkSTdsTDdvQmxTYXBhVkZ1TGpEMVlybVpSTW1fQnNyd0Y1c0FFOW5IQmtYX2VycGM1bmFkcUV2cUhSUUV2YzZMbEFRM3E1SF9ITkF0RG5Kc2xfQ0NSb0JEMnYtTUNidzZJRXNKeUk?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeGFacUlLbUtvYmRhU2NlcHRyaDNobGd1dGRnU2EwYnhQTUVERlhPOEhTT2ZVUEJKSkxmb0pBelkyakMxdl9kanBTbHdmM0tMR3cza05MU3h3eXF5VnJuS1d1QXFUc25HU0U1YU9Id3g3VVBGcVZZQ0F2cFNjVzdGZFBOam0wNjlrR2VTdEJSb0h6bF9jby1jeFk0Y2FwRFVTUS1DcU9PaWxBUDE2?oc=5"
+    },
+    {
+      "tag": "Climate",
+      "title": "Fiji extends state of disaster as El Niño fuels severe drought",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "tag": "Climate",
+      "title": "Nigeria faces widespread electricity outage",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/nigeria-faces-widespread-electricity-outage"
+    },
+    {
+      "tag": "Bio",
+      "title": "WHO’s chief arrives in eastern Congo to push for truce as violence hampers Ebola response",
+      "source": "AP",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTzAwMUUzbENUT0ZhSHBMcS1tQTN2aXZTakhqbV9SRDJta3dic0VQUkZFdjZsWWY1WVhnamVISVdoYWgzSXlTUW1XUFBPWHZMY2Z6T0htWERtSldZN0R1eU8xeWQwYmg1WGF2SzlRUzYwZWpXZHJjcElKZ0lYQ3h0dGgzV08?oc=5"
     },
     {
       "tag": "AI & tech",
-      "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcEhmQi1VSHhKMDVCbHpaWTlLZktXaXB1cFRKSTZkM0pOT1lILW54LUt1UmVzcVpQZmFQdlM0YllpbkVIaWtiS3JBMFF5ZnlSbDlnSk9uUVl2RmRpenhSOC1FQm14RG0zWnVJUExrYm04OGl6anFJZXNZU3dtek4xS2M2d2U4cUlNejhkbnZUZF9jaXc1bEUzN250SGxUNklCaHNJX1dxdkVnZWxKLWRxX0Jn?oc=5"
-    },
-    {
-      "tag": "Climate",
-      "title": "What the Democratic Republic of the Congo’s 2035 climate pledge means for forests",
-      "source": "Carbon Brief",
-      "url": "https://www.carbonbrief.org/what-the-democratic-republic-of-the-congos-2035-climate-pledge-means-for-forests"
-    },
-    {
-      "tag": "Climate",
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
-      "source": "NPR",
-      "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
-    },
-    {
-      "tag": "Nuclear",
-      "title": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5"
+      "title": "Spain’s rail operator hit by cyberattack, compromising personal data",
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/12/19/spains-rail-operator-hit-by-cyberattack-compromising-personal-data?traffic_source=rss"
     },
     {
       "tag": "Geopolitics",
-      "title": "Ukraine strikes Crimea’s Kerch Bridge again as Zelenskyy urges an extended ceasefire",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOGZaZXM2YmlwaVQzMFdqQktneHZzM1JXVEtzMTVHd1dQNm04cHFVcExDc3NHMVlieXJXeTZibTl4RWxFWDQ0TXFMZGRYVjlINlM0d0N0UVFmaEhNZmlWYWRxaG5uZExLRjE3Nlp1SXVITVZCQW5fRHAtd20xT21ldnNDTGduT1dDb2pFWG9nWkVIaW5BV1I3VkMwVVJZeXc?oc=5"
+      "title": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire",
+      "source": "France 24",
+      "url": "https://www.france24.com/en/middle-east/20261219-hamas-accuses-israel-s-eisenkot-of-blatant-disregard-for-gaza-ceasefire"
     }
   ]
 }
