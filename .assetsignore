@@ -1,0 +1,9 @@
+# Not needed on the preview site
+.git
+.github
+brain.py
+shadow.py
+requirements.txt
+tests
+wrangler.jsonc
+.assetsignore
