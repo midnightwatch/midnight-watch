@@ -1,0 +1,24 @@
+[
+  {
+    "date": "2026-12-24",
+    "scores": {
+      "nuclear": 1.4,
+      "climate": 1.2,
+      "ai": 1.0,
+      "bio": 0.4,
+      "leadership": 1.1
+    },
+    "weighted_score": 1.155,
+    "expected_seconds": 82.3,
+    "most_likely": {
+      "bucket": "80",
+      "label": "80s",
+      "probability": 0.3
+    },
+    "direction": {
+      "closer": 0.7,
+      "hold": 0.25,
+      "back": 0.05
+    }
+  }
+]

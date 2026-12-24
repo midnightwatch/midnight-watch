@@ -1,0 +1,22 @@
+{
+  "anchor_seconds": 85,
+  "anchor_date": "2026-01-27",
+  "next_announcement": "2027-01-26",
+  "scores": {
+    "nuclear": 1.4,
+    "climate": 1.2,
+    "ai": 1.0,
+    "bio": 0.4,
+    "leadership": 1.1
+  },
+  "notes": {
+    "nuclear": "New START expired Feb 2026; US-Iran war and blockade; Ukraine war continues. No nuclear use or test.",
+    "climate": "2026 near/above 1.5C, record emissions, COP31 ended without a pact.",
+    "ai": "Military AI accelerating, models hacking in tests, no binding autonomous-weapons rules.",
+    "bio": "Ebola/Nipah/H5N1 activity, partly offset by bioweapons-verification progress.",
+    "leadership": "Failure-of-leadership pattern continued; mediation channels still open."
+  },
+  "seeded": "2026-12-24",
+  "last_updated": "2026-12-24",
+  "evidence_log": []
+}
