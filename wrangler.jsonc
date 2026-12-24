@@ -1,0 +1,10 @@
+{
+  // Cloudflare preview deployment: serves the repo as a static site so
+  // branch previews (e.g. shadow-forecast) get their own link-only URL.
+  // The public site stays on GitHub Pages; this changes nothing there.
+  "name": "midnight-watch-preview",
+  "compatibility_date": "2026-12-24",
+  "assets": {
+    "directory": "."
+  }
+}
