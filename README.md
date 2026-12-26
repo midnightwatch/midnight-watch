@@ -27,6 +27,20 @@ The clock is anchored to the official Bulletin reading (85 seconds, January 2026
 - A pressure that has not been in the news for 7 days fades by itself, 10% a day, and closes when it is nearly gone.
 - At most 8 pressures can be open. "No change" is a normal, expected outcome.
 
+## Shadow forecast (not on the site)
+
+Beside the public clock, `shadow.py` quietly forecasts the **next official
+Bulletin setting** (announced 26 January 2027). It scores change since the
+January 2026 statement in five domains — nuclear/wars 40%, climate 20%,
+AI 15%, bio 10%, leadership/cooperation 15% — and maps the weighted score
+to a probability distribution over the next setting, with the board's
+inertia built in. Groq only argues the evidence each day; deterministic
+code clamps the score changes and does all the arithmetic. Output goes to
+`data/shadow/` and is not shown on the website. If the shadow step fails,
+the public reading is unaffected. Backtesting against the 2016-2026
+announcements suggested this approach predicts the official clock better
+than the daily pressure pile; shadow mode is how that gets proven live.
+
 ## How it runs
 
 | Part | Tool | Cost |
@@ -43,6 +57,9 @@ Files:
 |---|---|
 | `index.html` | The whole website. Reads the JSON files in `data/`. |
 | `brain.py` | The daily job: fetch news, ask the six AIs, apply the rules, write the data files. |
+| `shadow.py` | Shadow forecast of the next official setting. Writes only to `data/shadow/`. |
+| `tests/test_shadow.py` | Tests for the shadow forecast (`python -m unittest discover tests`). |
+| `data/shadow/` | Shadow state, latest forecast, history, and v1 comparison. Not read by the site. |
 | `share_image.py` | Draws the picture shown when the link is shared in chat apps. |
 | `.github/workflows/daily.yml` | Runs `brain.py` at 23:00 UTC and commits the result, dated for the next day. The site shows it from 00:00 UTC. |
 | `.github/workflows/publish.yml` | Waits until 00:00 UTC and renames `data/share-next.png` to `data/share.png`. |

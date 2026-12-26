@@ -49,6 +49,13 @@ jobs:
             python brain.py
           fi
 
+      - name: Run shadow forecast
+        if: ${{ github.event.inputs.month == '' && github.event.inputs.reset != 'RESET' }}
+        continue-on-error: true
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python shadow.py
+
       - name: Commit the reading
         run: |
           git config user.name "midnight-watch-bot"

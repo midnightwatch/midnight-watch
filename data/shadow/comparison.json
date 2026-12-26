@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-24",
+  "v1_seconds": 70.9,
+  "v1_implied_official_move": -14.1,
+  "shadow_expected_seconds": 82.3,
+  "shadow_most_likely": {
+    "bucket": "80",
+    "label": "80s",
+    "probability": 0.3
+  },
+  "shadow_direction": {
+    "closer": 0.7,
+    "hold": 0.25,
+    "back": 0.05
+  },
+  "note": "v1 is a daily danger meter; shadow forecasts the next official setting."
+}

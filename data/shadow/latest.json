@@ -1,0 +1,69 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T22:41:55.314397+00:00",
+  "anchor_seconds": 85,
+  "anchor_date": "2026-01-27",
+  "next_announcement": "2027-01-26",
+  "scores": {
+    "nuclear": 1.4,
+    "climate": 1.2,
+    "ai": 1.0,
+    "bio": 0.4,
+    "leadership": 1.1
+  },
+  "domain_weights": {
+    "nuclear": 0.4,
+    "climate": 0.2,
+    "ai": 0.15,
+    "bio": 0.1,
+    "leadership": 0.15
+  },
+  "forecast": {
+    "weighted_score": 1.155,
+    "expected_seconds": 82.3,
+    "most_likely": {
+      "bucket": "80",
+      "label": "80s",
+      "probability": 0.3
+    },
+    "probabilities": [
+      {
+        "bucket": "back",
+        "label": "86s or more (move back)",
+        "probability": 0.05
+      },
+      {
+        "bucket": "hold",
+        "label": "85s (hold)",
+        "probability": 0.25
+      },
+      {
+        "bucket": "83_84",
+        "label": "83-84s",
+        "probability": 0.15
+      },
+      {
+        "bucket": "81_82",
+        "label": "81-82s",
+        "probability": 0.2
+      },
+      {
+        "bucket": "80",
+        "label": "80s",
+        "probability": 0.3
+      },
+      {
+        "bucket": "79_or_closer",
+        "label": "79s or closer",
+        "probability": 0.05
+      }
+    ],
+    "direction": {
+      "closer": 0.7,
+      "hold": 0.25,
+      "back": 0.05
+    }
+  },
+  "summary": "Already updated today; forecast unchanged.",
+  "method": "Domain scores vs last official statement, weighted, mapped through board-inertia calibration. Shadow mode: not shown on the site."
+}
