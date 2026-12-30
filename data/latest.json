@@ -1,7 +1,7 @@
 {
   "sample": false,
-  "date": "2026-12-29",
-  "seconds": 69.5,
+  "date": "2026-12-30",
+  "seconds": 69.0,
   "previous": 69.5,
   "official_reset": false,
   "anchor": 85.0,
@@ -20,11 +20,11 @@
       "id": "nuclear-nk-missiles",
       "area": "Nuclear",
       "name": "North Korea resumes missile tests",
-      "weight": 1.1,
+      "weight": 1.3,
       "since": "2026-12-10",
-      "last_seen": "2026-12-23",
-      "status": "same",
-      "delta": 0.0
+      "last_seen": "2026-12-30",
+      "status": "up",
+      "delta": 0.2
     },
     {
       "id": "bio-ebola",
@@ -113,8 +113,18 @@
       "weight": 0.4,
       "since": "2026-12-18",
       "last_seen": "2026-12-23",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
+    },
+    {
+      "id": "ai-code-theft",
+      "area": "AI & tech",
+      "name": "Hackers steal code for Gemini AI models",
+      "weight": 0.3,
+      "since": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "status": "new",
+      "delta": 0.3
     },
     {
       "id": "geopolitics-ukraine-missile",
@@ -253,7 +263,7 @@
       "weight": 0.1,
       "since": "2026-12-23",
       "last_seen": "2026-12-23",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
     },
     {
@@ -263,7 +273,7 @@
       "weight": 0.1,
       "since": "2026-12-23",
       "last_seen": "2026-12-23",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
     },
     {
@@ -355,8 +365,8 @@
       "weight": 5.0,
       "since": "2026-11-02",
       "last_seen": "2026-12-28",
-      "status": "up",
-      "delta": 0.1
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "nuclear-nk-missiles",
@@ -385,8 +395,8 @@
       "weight": 0.7,
       "since": "2026-11-05",
       "last_seen": "2026-12-28",
-      "status": "up",
-      "delta": 0.2
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "ai-misuse",
@@ -465,8 +475,8 @@
       "weight": 0.3,
       "since": "2026-12-27",
       "last_seen": "2026-12-28",
-      "status": "up",
-      "delta": 0.2
+      "status": "same",
+      "delta": 0.0
     },
     {
       "id": "nuclear-ukraine-bridge",
@@ -615,7 +625,7 @@
       "weight": 0.1,
       "since": "2026-12-08",
       "last_seen": "2026-12-22",
-      "status": "same",
+      "status": "fading",
       "delta": 0.0
     },
     {
@@ -689,90 +699,66 @@
       "delta": 0.0
     }
   ],
-  "generated_at": "2026-12-29T04:33:40+00:00",
-  "yesterday_lede": "The clock moves to 69.5 seconds, 0.5 closer to midnight than yesterday: iran’s pledge to intensify its nuclear program raises nuclear tension.",
+  "generated_at": "2026-12-30T03:14:46+00:00",
+  "yesterday_lede": "The clock holds at 69.5 seconds: uS strikes on Cuba represent a fresh geopolitical escalation.",
   "chair": {
-    "lede": "The clock holds at 69.5 seconds: uS strikes on Cuba represent a fresh geopolitical escalation.",
+    "lede": "The clock moves to 69.0 seconds, 0.5 closer to midnight than yesterday: north Korea’s pledge to expand its nuclear arsenal adds a fresh nuclear escalation.",
     "body": [
-      "Multiple headlines confirmed that the United States launched a series of air and missile strikes against Cuban military targets, marking a sharp escalation in a region already tense from longstanding US‑Cuba friction.",
-      "The strikes have provoked diplomatic condemnations from Cuba, the United Nations, China, the European Union and several other nations, raising the risk of a broader confrontation and destabilising regional security.",
-      "No other existing pressures changed; the new Cuban escalation is therefore added as a separate geopolitical pressure with a modest weight."
+      "A North Korean leader’s public vow to grow the nuclear arsenal intensifies the existing missile‑test pressure, prompting an increase in its weight.",
+      "Two separate reports detail a breach in which hackers stole the code for two Gemini AI models and Google confirmed cutting‑edge AI code was stolen in a Christmas‑time hack, introducing a new AI‑security threat.",
+      "No other pressures showed material change; the clock therefore holds aside from the adjustments above."
     ]
   },
   "experts": [
     {
       "role": "Nuclear",
       "focus": "arsenals, treaties, threats",
-      "vote": "hold",
-      "say": "No new nuclear weapon development or treaty collapse; the missile incursion was deemed accidental and the Akkuyu plant start‑up is a routine nuclear power issue already covered by existing pressures."
+      "vote": "worse",
+      "say": "North Korean leader’s vow to expand the nuclear arsenal adds a fresh escalation to the existing missile‑test pressure."
     },
     {
       "role": "Climate",
       "focus": "emissions, extremes, policy",
       "vote": "hold",
-      "say": "No new climate‑related developments; existing pressures unchanged."
+      "say": "No new climate-specific development; the recent report summarizes existing extreme weather trends already covered."
     },
     {
       "role": "Bio",
       "focus": "outbreaks, labs, weapons",
       "vote": "hold",
-      "say": "No new biological outbreak, pandemic, lab safety, or antimicrobial resistance news appeared in the last 24 hours."
+      "say": "No new disease outbreak, lab incident, or major bio‑security change reported in the last 24 hours."
     },
     {
       "role": "AI & tech",
       "focus": "capabilities, misuse, controls",
-      "vote": "hold",
-      "say": "No new AI misuse, weaponization, or cyber‑attack incidents beyond existing pressures; recent headlines focus on regulations, funding, and general cyber‑risk discussions."
+      "vote": "worse",
+      "say": "Recent reports of a hacker stealing code for two Gemini AI models (16) and Google confirming cutting‑edge AI code was stolen in a Christmas hack (27) add a fresh AI‑security threat beyond the existing exam‑cheating pressure."
     },
     {
       "role": "Geopolitics",
       "focus": "wars, alliances, leadership",
       "vote": "worse",
-      "say": "US military strikes on Cuba represent a new major escalation and a fresh geopolitical danger, raising the risk of broader conflict. This development was reported in multiple headlines (e.g., 6, 22, 30, 35, 43, 44)."
+      "say": "North Korean leader’s vow to expand the nuclear arsenal introduces a fresh escalation beyond the ongoing missile tests, increasing nuclear risk."
     }
   ],
   "headlines": [
     {
-      "tag": "Geopolitics",
-      "title": "Here’s what to know about the US military strikes on Cuba",
+      "tag": "Nuclear",
+      "title": "North Korean leader vows to expand nuclear arsenal and condemns US over Cuba strike",
       "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE83ejFoMjFPRFR3MUxlM09DV1Izc3JLM24zNGRXdG1RNzFKTzJqWWNXQ0VBaFdzR1IyTlk2dTI0WHM3ZXNVN0NvdlhpakZvVFZsRnprSFhaN25QV21NYi1ac0pLWlRUTXFRTU5Cbw?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzdZOEZRZktMNWpKaVpsWFVHSDRuSG9hejhDa1N6QkhjT1ZGM2oxei1hMTBJRU9Id3V6TldoSEZFU0ZUbU10MHVSeGVmVW9xcVZVYnRvdkp0TWZWbXBkUG9nLXkyR2pUMk81RlBCaVd3b0hfMGxjb2lVQm9EUk9Idk9GZFNwSEQyMTFSMG9lbHRZVDVZZkE?oc=5"
     },
     {
-      "tag": "Geopolitics",
-      "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5"
-    },
-    {
-      "tag": "Geopolitics",
-      "title": "Trump says US has launched strikes on Cuba in a major escalation",
-      "source": "AP",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUmJWUG9uZFFYM0lseTdWVS15OW5qSFE2YWc5bFNGMmZOQ3diVmphNDQ0S2NXLW9JMzM1d3RxT21kRmtaX2t3d2lWYXRyd290YmZ2SEZzWWc3OTcyQWdDSnlJUGlWMndyVnk1XzJKNWdqVVRKSEQ4RTRqOXRZMEVMTC1DWUp3eG9zWmV6YjYzM3hIZWxoMW1UMTNoSW45bG8zMWp3M2VqcWE2TW9IV3BIcHFCbXRwYmhKSWE2WVdVMA?oc=5"
-    },
-    {
-      "tag": "Geopolitics",
-      "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+      "tag": "AI & tech",
+      "title": "Google says hacker stole code of two Gemini AI models in data breach",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5"
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5"
     },
     {
-      "tag": "Geopolitics",
-      "title": "Cuba calls for emergency meeting of UN Security Council after US strikes",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNb2hrd1dRSmM3bFBpaXJYLU9QR1BjTUZtUXhVOUs4bjRhNDh5eTBPVkhocU1oTGpSTUpnZzV6X1liSVVUZ3ZhREhYMGdqZzZtYW5YbTJ1Q1N3emFJeVUxQnhEamthUkxyLVFEVHpKUFJoLU1Qd2RFYWFYVmlMZldnWWFrbEdScXplUlI3OGFLNWtVc2w1dEg4clA0Z2pYdXFQU0pHM1lrdmp5WURJRldrQW1fYk1vQ2s?oc=5"
-    },
-    {
-      "tag": "Geopolitics",
-      "title": "Trump says US struck military targets in Cuba, destroyed weapons",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZUlYV21tZ0x2RDN1emFjVVpmVWsxMFFEdkVrcDFVSTBPMF9VOUpYRERFTlhnaGdKcTVMRlBzbkFHOW5rNmdOMzNpZ1NEbDFSUTBkM3NNMzQxTDJ5bnNWUXpYV19tTVIzN0JPQXpVbjR2QWlZLVJHNnh6anFsbWVnQi16cEFPb1ZtWGJjTDcxM1g1eTc1SklkajV4S0hjTW1PaDBlZmJ6WFo?oc=5"
-    },
-    {
-      "tag": "Geopolitics",
-      "title": "World reacts to US military strikes on Cuba",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRmVYNVFNdGxFY1oxZkZ6R2w0MlFkaFRjUjBWblVVbDdER2o4eWZtZmpNcmRNY0Z1cE5uTEYyTzRnX18ydTlNaEU2eXVERWc5bTdldnhNRFhRNktsSnJWalJIdHNaZHY1VmZhMHZPY3BySXBSbndwQUxSTnpKTFhQNV9CTHI1aERqZXVKNlM5a1RUa1c0Q2JKNW1uaWZySW1NV0tyNjNZQlJkSWY2Znc?oc=5"
+      "tag": "AI & tech",
+      "title": "Google says cutting-edge AI code stolen in Christmas hack",
+      "source": "BBC",
+      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
