@@ -1,0 +1,223 @@
+{
+  "month": "2026-12",
+  "label": "December 2026",
+  "days": 31,
+  "first_day": "2026-12-01",
+  "last_day": "2026-12-31",
+  "start": 77.6,
+  "end": 68.5,
+  "low": 68.5,
+  "high": 77.6,
+  "moves": 24,
+  "split_days": 10,
+  "votes": {
+    "Nuclear": {
+      "worse": 13,
+      "hold": 18,
+      "better": 0
+    },
+    "Climate": {
+      "worse": 21,
+      "hold": 7,
+      "better": 3
+    },
+    "Bio": {
+      "worse": 13,
+      "hold": 14,
+      "better": 4
+    },
+    "AI & tech": {
+      "worse": 16,
+      "hold": 12,
+      "better": 3
+    },
+    "Geopolitics": {
+      "worse": 23,
+      "hold": 8,
+      "better": 0
+    }
+  },
+  "biggest": [
+    {
+      "date": "2026-12-02",
+      "from": 77.6,
+      "to": 77.1,
+      "lede": "The clock moves to 77.1 seconds, 0.5 closer to midnight than yesterday: severe winter storm flooding in Gaza and a massive Southern California storm add fresh extreme‑weather crises."
+    },
+    {
+      "date": "2026-12-07",
+      "from": 76.5,
+      "to": 76.0,
+      "lede": "The clock moves to 76.0 seconds, 0.5 closer to midnight than yesterday: new deadly landslides in Ecuador and worsening Ebola violence increase climate and bio pressures."
+    },
+    {
+      "date": "2026-12-10",
+      "from": 75.7,
+      "to": 75.2,
+      "lede": "The clock moves to 75.2 seconds, 0.5 closer to midnight than yesterday: north Korea’s renewed missile launches and a spreading Nipah outbreak add fresh serious dangers."
+    },
+    {
+      "date": "2026-12-11",
+      "from": 75.2,
+      "to": 74.7,
+      "lede": "The clock moves to 74.7 seconds, 0.5 closer to midnight than yesterday: new extreme weather in the Maldives and a serious health setback in Afghanistan raise immediate risks."
+    },
+    {
+      "date": "2026-12-12",
+      "from": 74.7,
+      "to": 74.2,
+      "lede": "The clock moves to 74.2 seconds, 0.5 closer to midnight than yesterday: cyclone Kaani’s landfall and OpenAI’s new GPT‑6.3 Astra model raise immediate risks."
+    }
+  ],
+  "official": 85,
+  "title": "December 2026: Clock Slides Toward Midnight",
+  "summary": "The Doomsday Clock began December at 77.6 seconds and ended at 68.5 seconds, its lowest point of the month. The single biggest driver of the decline was the cascade of new nuclear and climate threats, from North Korea’s missile launches to worsening floods and heat extremes.",
+  "sections": [
+    {
+      "heading": "What moved the clock",
+      "body": [
+        "Each day the board recorded a move on 24 of the 31 days. The most consequential pushes closer to midnight came from fresh nuclear risks – China’s satellite‑weapon test (Dec 5), North Korea’s renewed missile launches and its pledge to expand its arsenal (Dec 10, Dec 30), and Iran’s intensified nuclear programme (Dec 28) – and from accelerating climate emergencies, including record El Niño‑driven floods in Gaza, Sudan, Kinshasa and Ecuador, plus severe storms in the Maldives and the Maldives‑Kaani cyclone (Dec 11‑12).",
+        "Biological threats also added pressure, with Ebola violence in the DRC (Dec 1, Dec 7, Dec 25) and the spread of Nipah virus in India (Dec 9‑10). AI‑related misuse surged in mid‑month, highlighted by a record rise in military AI spending (Dec 8) and a wave of AI‑driven cyber attacks (Dec 24‑26)."
+      ]
+    },
+    {
+      "heading": "Where the experts disagreed",
+      "body": [
+        "Ten days saw experts split between “worse” and “better”. The disagreements were: Dec 1 (Bio worse vs. AI & tech better), Dec 4 (Nuclear, Climate, Geopolitics worse vs. Bio better), Dec 6 (Geopolitics worse vs. Climate better), Dec 8 (AI & tech, Geopolitics worse vs. Bio better), Dec 9 (Nuclear, Bio, Geopolitics worse vs. AI & tech better), Dec 18 (Nuclear, AI & tech, Geopolitics worse vs. Climate better), Dec 19 (Bio, AI & tech worse vs. Climate better), Dec 20 (Climate, AI & tech, Geopolitics worse vs. Bio better), Dec 22 (Nuclear, Climate, Bio, Geopolitics worse vs. AI & tech better), Dec 24 (Climate, AI & tech, Geopolitics worse vs. Bio better)."
+      ]
+    },
+    {
+      "heading": "What to watch next month",
+      "body": [
+        "January will be critical to see whether diplomatic channels can curb the nuclear escalations in East Asia and the Middle East, and whether climate‑related humanitarian crises in Sudan, the Sahel and South‑East Asia can be mitigated. Monitoring AI governance actions—especially any new export controls or model shutdowns—will also be essential to gauge whether misuse risks can be contained."
+      ]
+    }
+  ],
+  "series": [
+    {
+      "date": "2026-12-01",
+      "seconds": 77.6
+    },
+    {
+      "date": "2026-12-02",
+      "seconds": 77.1
+    },
+    {
+      "date": "2026-12-03",
+      "seconds": 76.8
+    },
+    {
+      "date": "2026-12-04",
+      "seconds": 76.8
+    },
+    {
+      "date": "2026-12-05",
+      "seconds": 76.5
+    },
+    {
+      "date": "2026-12-06",
+      "seconds": 76.5
+    },
+    {
+      "date": "2026-12-07",
+      "seconds": 76.0
+    },
+    {
+      "date": "2026-12-08",
+      "seconds": 75.7
+    },
+    {
+      "date": "2026-12-09",
+      "seconds": 75.7
+    },
+    {
+      "date": "2026-12-10",
+      "seconds": 75.2
+    },
+    {
+      "date": "2026-12-11",
+      "seconds": 74.7
+    },
+    {
+      "date": "2026-12-12",
+      "seconds": 74.2
+    },
+    {
+      "date": "2026-12-13",
+      "seconds": 73.7
+    },
+    {
+      "date": "2026-12-14",
+      "seconds": 73.2
+    },
+    {
+      "date": "2026-12-15",
+      "seconds": 72.7
+    },
+    {
+      "date": "2026-12-16",
+      "seconds": 72.2
+    },
+    {
+      "date": "2026-12-17",
+      "seconds": 72.1
+    },
+    {
+      "date": "2026-12-18",
+      "seconds": 71.6
+    },
+    {
+      "date": "2026-12-19",
+      "seconds": 71.8
+    },
+    {
+      "date": "2026-12-20",
+      "seconds": 71.5
+    },
+    {
+      "date": "2026-12-21",
+      "seconds": 71.5
+    },
+    {
+      "date": "2026-12-22",
+      "seconds": 71.4
+    },
+    {
+      "date": "2026-12-23",
+      "seconds": 70.9
+    },
+    {
+      "date": "2026-12-24",
+      "seconds": 70.9
+    },
+    {
+      "date": "2026-12-25",
+      "seconds": 70.4
+    },
+    {
+      "date": "2026-12-26",
+      "seconds": 70.5
+    },
+    {
+      "date": "2026-12-27",
+      "seconds": 70.0
+    },
+    {
+      "date": "2026-12-28",
+      "seconds": 69.5
+    },
+    {
+      "date": "2026-12-29",
+      "seconds": 69.5
+    },
+    {
+      "date": "2026-12-30",
+      "seconds": 69.0
+    },
+    {
+      "date": "2026-12-31",
+      "seconds": 68.5
+    }
+  ],
+  "generated_at": "2027-01-01T03:34:10+00:00"
+}
